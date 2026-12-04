@@ -19,3 +19,7 @@ Add movies to your list, mark films as watched, star favorites, and filter by wa
    `npx expo start`
 
 Open the project in Expo Go or a simulator.
+
+
+
+Contact us : akifaliyev@963gmail.com
